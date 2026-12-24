@@ -151,7 +151,6 @@ and verifies the autograder reports correct.
 | Prolog | ✓ |
 | Horstmann (Parsons puzzles) | not covered — drag-and-drop driven by external `horstmann.com/codecheck` CDN scripts; no programmatic API to inject a Parsons solution |
 | R terminal exercises | not covered — code execution requires the VPN-only backend at `mathcs.ursinus.edu` |
-| Problets / assignment layout | not testable in-browser (external links) |
 
 ## Per-language feature support notes
 

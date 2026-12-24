@@ -88,11 +88,10 @@ imageRef` references an `imageRef` that is never defined.
 change the check to verify the structure of the histogram (e.g. that
 `trials` has the right length and `img_str` is a non-empty data URL).
 
-## Skipped — out of scope for this harness (6)
+## Skipped — out of scope for this harness (5)
 
 | Exercise | Reason |
 |---|---|
-| Java Problets | Uses `layout: assignment` — external Problets/Epplets links, no in-browser autograder |
 | Horstmann Swap | Uses `layout: exercise_horstmann` — Parsons puzzle UI, not driven by `ace_editor` |
 | R Tutorial | Uses `layout: exercise_r` — separate layout the new debugger work doesn't touch |
 | R Quadratic | Same |
